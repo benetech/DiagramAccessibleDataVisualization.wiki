@@ -1,6 +1,0 @@
-
-# Members
-[[members]]
-
-# Minutes
-[[minutes]]
