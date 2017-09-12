@@ -1,7 +1,7 @@
 # Accessible Data Visualization Wiki
 
 ## Members
-[[members]]
+[[members-list]]
 
 ## Minutes
-[[minutes]]
+[[minutes-9.11.17]]
