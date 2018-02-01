@@ -5,5 +5,5 @@
 [[members-list]]
 
 ## Minutes
-[[minutes-9.11.17]]
-[[minutes-2.1.18]]
+* [[minutes-9.11.17]]
+* [[minutes-2.1.18]]
