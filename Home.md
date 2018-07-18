@@ -7,4 +7,5 @@
 ## Minutes
 * [[minutes-9.11.17]]
 * [[minutes-2.1.18]]
+* [[csun-2018-a11y-charts]]
 * [[minutes-7.13.18]]
