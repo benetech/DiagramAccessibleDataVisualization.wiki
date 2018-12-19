@@ -13,3 +13,4 @@
 * [[csun-2018-a11y-charts]]
 * [[minutes-7.13.18]]
 * [[minutes-10.02.18]]
+* [[minutes-12.19.18]]
