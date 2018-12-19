@@ -29,3 +29,4 @@ Here is the [audio recording](https://benetech.zoom.us/recording/share/pK3h6YDMP
 3. Charles & Doug to be buddies to focus on creating content for DIAGRAM
 4. Charles George and Doug to jump on a call to discuss accessible SVGs and SVGs in general which will be recorded and shared with folks
 5. Steve Noble will lead a group along with Bruce Walker, Doug Schepers and Suzan Briggs (copped here) from Benetech’s Business Development team on identify grant funding opportunities and secondarily to perhaps go after some of the funding.  (Ideally have a kickoff meeting sometime in January)
+6. Meet monthly for the next 6 months at least. Meet end of January and then again in February before the DIAGRAM F2F
