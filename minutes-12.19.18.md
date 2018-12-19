@@ -2,10 +2,10 @@
 December 19, 2018
 
 # Participants
-Charles LaPierre, Jason White, George Kerscher, Steve Noble, Bruce Walker, Gregorio Pellegrino, 
+Charles LaPierre, George Kerscher, Steve Noble, Bruce Walker, Gregorio Pellegrino, 
 
 # Regrets
-Ted Gies 
+Ted Gies, Jason White
 
 # Agenda
 How we can make progress toward concrete deliverables for this task force in the 18 months remaining. 
